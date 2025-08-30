@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hotel Verde Recanto | Reserva Online</title>
+  <meta name="description" content="Hotel Verde Recanto — natureza, conforto e hospitalidade. Reserve online." />
+  <meta property="og:title" content="Hotel Verde Recanto" />
+  <meta property="og:description" content="Seu refúgio de paz em meio ao verde. Reserve online com segurança." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="img/hero.jpg" />
+  <meta name="theme-color" content="#1a7f5a" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Merriweather:wght@300;400;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="header" id="topo">
+    <div class="container nav">
+      <a class="brand" href="#topo" aria-label="Hotel Verde Recanto - Início">
+        <img src="img/logo.svg" alt="" class="brand__logo" onerror="this.style.display='none'">
+        <span class="brand__text">Hotel <strong>Verde Recanto</strong></span>
+      </a>
+      <nav class="menu" aria-label="Navegação principal">
+        <button class="menu__toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-list">
+          <span class="menu__bar"></span><span class="menu__bar"></span><span class="menu__bar"></span>
+        </button>
+        <ul id="menu-list" class="menu__list">
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#acomodacoes">Acomodações</a></li>
+          <li><a href="#estrutura">Estrutura</a></li>
+          <li><a href="#galeria">Galeria</a></li>
+          <li><a href="#localizacao">Localização</a></li>
+          <li><a href="#contato">Contato</a></li>
+          <li><a class="btn btn--sm btn--primary btn-reservar" href="https://mde-reservas-frontend.herokuapp.com/d545181085df802eff714dec6abc3312" target="_blank" rel="noopener">Reservar</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" role="banner">
+      <div class="hero__bg" style="background-image:url('img/hero.jpg');"></div>
+      <div class="hero__overlay"></div>
+      <div class="container hero__content">
+        <h1 class="hero__title">Seu recanto no meio do verde</h1>
+        <p class="hero__subtitle">Natureza, conforto e hospitalidade para dias inesquecíveis. Desacelere no <strong>Hotel Verde Recanto</strong>.</p>
+        <div class="hero__cta">
+          <a class="btn btn--lg btn--primary btn-reservar" href="https://mde-reservas-frontend.herokuapp.com/d545181085df802eff714dec6abc3312" target="_blank" rel="noopener">Reservar agora</a>
+          <a class="btn btn--lg btn--ghost" href="https://wa.me/5511940277447" target="_blank" rel="noopener">Fale no WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section id="sobre" class="section section--alt">
+      <div class="container grid grid--2">
+        <div>
+          <h2 class="section__title">Sobre o Verde Recanto</h2>
+          <p>Inspirado pelas paisagens naturais e pelo acolhimento do interior, o <strong>Hotel Verde Recanto</strong> reúne charme rústico com conforto contemporâneo: enxoval macio, ambientes arejados e áreas ao ar livre.</p>
+          <p>Do café da manhã caprichado ao pôr-do-sol no jardim, cada momento aqui foi pensado para você relaxar e viver experiências memoráveis.</p>
+          <div class="stack gap-12">
+            <a class="btn btn--primary btn-reservar" href="https://mde-reservas-frontend.herokuapp.com/d545181085df802eff714dec6abc3312" target="_blank" rel="noopener">Reservar sua estadia</a>
+            <small class="muted">Políticas e disponibilidade no motor de reservas.</small>
+          </div>
+        </div>
+        <figure class="media-card">
+          <img src="img/sobre.jpg" alt="Varanda com rede e muito verde" loading="lazy">
+        </figure>
+      </div>
+    </section>
+
+    <!-- ACOMODAÇÕES -->
+    <section id="acomodacoes" class="section">
+      <div class="container">
+        <h2 class="section__title center">Acomodações</h2>
+        <p class="section__lead center">Quartos aconchegantes e funcionais para todas as ocasiões.</p>
+
+        <div class="cards">
+          <article class="card">
+            <img class="card__img" src="img/quarto-standard.jpg" alt="Quarto Standard" loading="lazy">
+            <div class="card__body">
+              <h3 class="card__title">Quarto Standard</h3>
+              <p class="card__text">Cama queen, ar-condicionado, frigobar e chuveiro com aquecimento.</p>
+              <ul class="tags"><li>Wi‑Fi</li><li>Smart TV</li><li>Ar-condicionado</li></ul>
+              <div class="card__actions">
+                <a class="btn btn--primary btn-reservar" href="https://mde-reservas-frontend.herokuapp.com/d545181085df802eff714dec6abc3312" target="_blank" rel="noopener">Reservar</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <img class="card__img" src="img/quarto-superior.jpg" alt="Quarto Superior" loading="lazy">
+            <div class="card__body">
+              <h3 class="card__title">Quarto Superior</h3>
+              <p class="card__text">Mais espaço e varanda com vista para o jardim. Enxoval premium.</p>
+              <ul class="tags"><li>Varanda</li><li>Vista Jardim</li><li>Café da manhã</li></ul>
+              <div class="card__actions">
+                <a class="btn btn--primary btn-reservar" href="https://mde-reservas-frontend.herokuapp.com/d545181085df802eff714dec6abc3312" target="_blank" rel="noopener">Reservar</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <img class="card__img" src="img/quarto-familia.jpg" alt="Quarto Família" loading="lazy">
+            <div class="card__body">
+              <h3 class="card__title">Quarto Família</h3>
+              <p class="card__text">Para até 4 hóspedes. Cama queen + solteiros e mini copa.</p>
+              <ul class="tags"><li>Até 4 pessoas</li><li>Mini copa</li><li>Ar-condicionado</li></ul>
+              <div class="card__actions">
+                <a class="btn btn--primary btn-reservar" href="https://mde-reservas-frontend.herokuapp.com/d545181085df802eff714dec6abc3312" target="_blank" rel="noopener">Reservar</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <img class="card__img" src="img/bangalo.jpg" alt="Bangalô Privativo" loading="lazy">
+            <div class="card__body">
+              <h3 class="card__title">Bangalô Privativo</h3>
+              <p class="card__text">Privacidade em meio ao verde. Deck de madeira e rede na varanda.</p>
+              <ul class="tags"><li>Privativo</li><li>Ar livre</li><li>Deck</li></ul>
+              <div class="card__actions">
+                <a class="btn btn--primary btn-reservar" href="https://mde-reservas-frontend.herokuapp.com/d545181085df802eff714dec6abc3312" target="_blank" rel="noopener">Reservar</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ESTRUTURA -->
+    <section id="estrutura" class="section section--alt">
+      <div class="container">
+        <h2 class="section__title center">Estrutura & Lazer</h2>
+        <div class="features">
+          <div class="feature"><div class="feature__icon">🏊</div><h3>Piscina</h3><p>Área ensolarada com espreguiçadeiras.</p></div>
+          <div class="feature"><div class="feature__icon">🌿</div><h3>Jardins</h3><p>Redário e trilhas leves para relaxar.</p></div>
+          <div class="feature"><div class="feature__icon">🥐</div><h3>Café da manhã</h3><p>Frutas, pães artesanais e delícias regionais.</p></div>
+          <div class="feature"><div class="feature__icon">🅿️</div><h3>Estacionamento</h3><p>Gratuito e interno (sujeito à disponibilidade).</p></div>
+          <div class="feature"><div class="feature__icon">📶</div><h3>Wi‑Fi</h3><p>Internet rápida nos quartos e áreas comuns.</p></div>
+          <div class="feature"><div class="feature__icon">🐾</div><h3>Pet friendly</h3><p>Consulte regras para seu pet.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALERIA -->
+    <section id="galeria" class="section">
+      <div class="container">
+        <h2 class="section__title center">Galeria</h2>
+        <div class="gallery">
+          <a href="img/galeria-1.jpg" class="gallery__item"><img src="img/galeria-1.jpg" alt="Piscina e jardim"></a>
+          <a href="img/galeria-2.jpg" class="gallery__item"><img src="img/galeria-2.jpg" alt="Suíte com varanda"></a>
+          <a href="img/galeria-3.jpg" class="gallery__item"><img src="img/galeria-3.jpg" alt="Café da manhã"></a>
+          <a href="img/galeria-4.jpg" class="gallery__item"><img src="img/galeria-4.jpg" alt="Área externa"></a>
+          <a href="img/galeria-5.jpg" class="gallery__item"><img src="img/galeria-5.jpg" alt="Detalhes de decoração"></a>
+          <a href="img/galeria-6.jpg" class="gallery__item"><img src="img/galeria-6.jpg" alt="Jardins"></a>
+        </div>
+      </div>
+
+      <!-- Lightbox -->
+      <div class="lightbox" id="lightbox" aria-hidden="true">
+        <button class="lightbox__close" aria-label="Fechar">×</button>
+        <img class="lightbox__img" alt="Imagem ampliada">
+      </div>
+    </section>
+
+    <!-- LOCALIZAÇÃO -->
+    <section id="localizacao" class="section section--alt">
+      <div class="container grid grid--2">
+        <div>
+          <h2 class="section__title">Localização</h2>
+          <p>Pertinho da natureza e com acesso fácil. Use o mapa para traçar sua rota até o <strong>Verde Recanto</strong>.</p>
+          <div class="stack gap-12">
+            <a class="btn btn--ghost" href="https://www.google.com/maps/search/?api=1&query=Hotel+Verde+Recanto" target="_blank" rel="noopener">Abrir no Google Maps</a>
+            <a class="btn btn--primary btn-reservar" href="https://mde-reservas-frontend.herokuapp.com/d545181085df802eff714dec6abc3312" target="_blank" rel="noopener">Reservar</a>
+          </div>
+        </div>
+        <div class="map-wrap">
+          <iframe class="map" loading="lazy"
+            src="https://www.google.com/maps?q=Hotel+Verde+Recanto&output=embed"
+            referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato" class="section">
+      <div class="container grid grid--2">
+        <div>
+          <h2 class="section__title">Contato</h2>
+          <ul class="contact">
+            <li><strong>E-mail:</strong> <a href="mailto:thiago@mde.com.br">thiago@mde.com.br</a></li>
+            <li><strong>WhatsApp:</strong> <a href="https://wa.me/5511940277447" target="_blank" rel="noopener">+55 11 94027-7447</a></li>
+          </ul>
+
+          <form class="form" action="mailto:thiago@mde.com.br" method="post" enctype="text/plain">
+            <div class="form__field">
+              <label for="nome">Nome</label>
+              <input id="nome" name="Nome" type="text" required placeholder="Seu nome" />
+            </div>
+            <div class="form__field">
+              <label for="email">E-mail</label>
+              <input id="email" name="E-mail" type="email" required placeholder="voce@exemplo.com" />
+            </div>
+            <div class="form__field">
+              <label for="mensagem">Mensagem</label>
+              <textarea id="mensagem" name="Mensagem" rows="4" placeholder="Como podemos ajudar?"></textarea>
+            </div>
+            <button class="btn btn--primary" type="submit">Enviar</button>
+          </form>
+        </div>
+        <figure class="media-card">
+          <img src="img/contato.jpg" alt="Recepção aconchegante" loading="lazy">
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__content">
+      <p>© 2025 Hotel Verde Recanto • Todos os direitos reservados.</p>
+      <div class="footer__links">
+        <a href="https://wa.me/5511940277447" target="_blank" rel="noopener" class="btn btn--sm btn--ghost">WhatsApp</a>
+        <a href="mailto:thiago@mde.com.br" class="btn btn--sm btn--ghost">E-mail</a>
+        <a href="https://mde-reservas-frontend.herokuapp.com/d545181085df802eff714dec6abc3312" target="_blank" rel="noopener" class="btn btn--sm btn--primary btn-reservar">Reservar</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Floating Button -->
+  <a href="https://wa.me/5511940277447" class="whatsapp-float" target="_blank" aria-label="Fale conosco no WhatsApp">
+    <svg viewBox="0 0 256 256" class="wa-ico" aria-hidden="true"><path fill="currentColor" d="M128,24A104,104,0,0,0,33.53,183.15L24,232l49.21-9.26A104,104,0,1,0,128,24Zm60.31,148.28c-2.56,7.24-12.64,13.25-20.58,15.02a40.41,40.41,0,0,1-18.36-.17c-4.21-.97-9.6-3.12-19.63-7.39c-34.53-14.89-57-49.12-58.73-51.46c-1.72-2.34-14.03-18.7-14.03-35.67s8.83-25.27,12.46-28.79s7.41-3.74,9.87-3.74s4.93.03,7.1.13c2.28.11,5.33-.86,8.35,6.36c3.02,7.24,9.59,25.03,10.45,26.84c.86,1.81,1.42,3.96.28,6.3c-1.13,2.34-1.69,3.74-3.32,5.78c-1.62,2.04-3.49,4.59-4.97,6.17c-1.62,1.72-3.31,3.59-1.42,6.93c1.89,3.34,8.41,13.84,18.07,22.41c12.41,11.01,22.85,14.42,26.19,16.02c3.34,1.59,5.26,1.41,7.2-.86c1.94-2.27,8.27-9.65,10.48-12.97c2.21-3.31,4.42-2.79,7.41-1.66c3,1.13,19.05,8.99,22.31,10.62s5.49,2.44,6.3,3.74S190.87,165.04,188.31,172.28Z"/></svg>
+  </a>
+
+  <!-- Sticky CTA (mobile) -->
+  <a class="sticky-cta btn btn--primary btn-reservar" href="https://mde-reservas-frontend.herokuapp.com/d545181085df802eff714dec6abc3312" target="_blank" rel="noopener">
+    Reservar agora
+  </a>
+
+  <script>
+    window.RESERVA_URL = "https://mde-reservas-frontend.herokuapp.com/d545181085df802eff714dec6abc3312";
+  </script>
+  <script src="js/script.js"></script>
+</body>
+</html>
